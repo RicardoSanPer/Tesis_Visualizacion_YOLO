@@ -87,4 +87,4 @@ Adicionalmente, los parámetros individuales de cada capa se pueden modificar en
 
 
 ## Video
-Introducción a las redes neuronales convolucionales, animado con ayuda de los componentes desarrollados en este proyecto: https://youtu.be/Qev6kNyxNaw
+Introducción a las redes neuronales convolucionales, animado con ayuda de los componentes desarrollados en este proyecto: https://youtu.be/xwlc7WSAduY
